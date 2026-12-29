@@ -17,7 +17,7 @@ Meet the team behind MedicalSuite:
 - GitHub: [ofentse-sithole](https://github.com/ofentse-sithole)
 
 ### Lufuno Nemudzivhadi
-- GitHub: [codebyLFN](https://github.com/codebyLFN)
+- GitHub: [codeWithLFN](https://github.com/codeWithLFN)
 
 ### Mobile App
 
@@ -44,6 +44,18 @@ Meet the team behind MedicalSuite:
 - Firebase Firestore Database
 - HTML5, CSS3, JavaScript
 - Bootstrap for Styling
+
+## Run the project locally
+
+### Web
+
+Serve `MedicalSuite/` as the web root (for example, run `python -m http.server 8000` in that directory with Python 3 installed), then open `http://localhost:8000/`.
+
+### Android
+
+Open `MedicalSuiteApp/MedicalExample/` in Android Studio and sync the Gradle project. The app is written in Kotlin and declares Android SDK 34 for compilation and API 26 as its minimum. Configure your own development Firebase project and Google services before testing authenticated features.
+
+Both applications are prototypes. Use synthetic accounts and appointment data, and verify authentication and database access rules before any real deployment.
 
 ## Usage
 
